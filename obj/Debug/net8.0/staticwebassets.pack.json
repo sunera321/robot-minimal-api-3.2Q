@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "/home/sunera/Music/Chili mama/New/Commands/robot-api/wwwroot/images/deakin-logo.png",
+      "PackagePath": "staticwebassets/images/deakin-logo.png"
+    },
+    {
+      "Id": "/home/sunera/Music/Chili mama/New/Commands/robot-api/wwwroot/styles/robot.css",
+      "PackagePath": "staticwebassets/styles/robot.css"
+    },
+    {
+      "Id": "/home/sunera/Music/Chili mama/New/Commands/robot-api/wwwroot/styles/theme-custom.css",
+      "PackagePath": "staticwebassets/styles/theme-custom.css"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.robot-api.props",
+      "PackagePath": "build\\robot-api.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.robot-api.props",
+      "PackagePath": "buildMultiTargeting\\robot-api.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.robot-api.props",
+      "PackagePath": "buildTransitive\\robot-api.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.robot-api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

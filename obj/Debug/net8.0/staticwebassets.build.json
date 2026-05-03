@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "htCBZAb7Cnf0d61wbQ0F6+qRV9vpJs6bG5sBLWw7lzU=",
+  "Source": "robot-api",
+  "BasePath": "_content/robot-api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "robot-api/wwwroot",
+      "Source": "robot-api",
+      "ContentRoot": "/home/sunera/Music/Chili mama/New/Commands/robot-api/wwwroot/",
+      "BasePath": "_content/robot-api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/home/sunera/Music/Chili mama/New/Commands/robot-api/wwwroot/images/deakin-logo.png",
+      "SourceId": "robot-api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/sunera/Music/Chili mama/New/Commands/robot-api/wwwroot/",
+      "BasePath": "_content/robot-api",
+      "RelativePath": "images/deakin-logo.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/images/deakin-logo.png"
+    },
+    {
+      "Identity": "/home/sunera/Music/Chili mama/New/Commands/robot-api/wwwroot/styles/robot.css",
+      "SourceId": "robot-api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/sunera/Music/Chili mama/New/Commands/robot-api/wwwroot/",
+      "BasePath": "_content/robot-api",
+      "RelativePath": "styles/robot.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/styles/robot.css"
+    },
+    {
+      "Identity": "/home/sunera/Music/Chili mama/New/Commands/robot-api/wwwroot/styles/theme-custom.css",
+      "SourceId": "robot-api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/sunera/Music/Chili mama/New/Commands/robot-api/wwwroot/",
+      "BasePath": "_content/robot-api",
+      "RelativePath": "styles/theme-custom.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/styles/theme-custom.css"
+    }
+  ]
+}

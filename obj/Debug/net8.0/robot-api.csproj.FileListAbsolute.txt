@@ -1,0 +1,72 @@
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/appsettings.Development.json
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/appsettings.json
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/robot-api.staticwebassets.runtime.json
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/robot-api
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/robot-api.deps.json
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/robot-api.runtimeconfig.json
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/robot-api.dll
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/robot-api.pdb
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/robot-api.xml
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/robot-api.csproj.AssemblyReference.cache
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/robot-api.GeneratedMSBuildEditorConfig.editorconfig
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/robot-api.AssemblyInfoInputs.cache
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/robot-api.AssemblyInfo.cs
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/robot-api.csproj.CoreCompileInputs.cache
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/robot-api.MvcApplicationPartsAssemblyInfo.cs
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/robot-api.MvcApplicationPartsAssemblyInfo.cache
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/staticwebassets.build.json
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/staticwebassets.development.json
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/staticwebassets/msbuild.robot-api.Microsoft.AspNetCore.StaticWebAssets.props
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/staticwebassets/msbuild.build.robot-api.props
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.robot-api.props
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.robot-api.props
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/staticwebassets.pack.json
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/scopedcss/bundle/robot-api.styles.css
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/robot-api.csproj.CopyComplete
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/robot-api.dll
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/refint/robot-api.dll
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/robot-api.xml
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/robot-api.pdb
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/robot-api.genruntimeconfig.cache
+/home/sunera/Music/Chili mama/New/Robot Console Project/Commands/robot-api/obj/Debug/net8.0/ref/robot-api.dll
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/appsettings.Development.json
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/appsettings.json
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/robot-api.staticwebassets.runtime.json
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/robot-api
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/robot-api.deps.json
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/robot-api.runtimeconfig.json
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/robot-api.dll
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/robot-api.pdb
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/robot-api.xml
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/sunera/Music/Chili mama/New/Commands/robot-api/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/robot-api.csproj.AssemblyReference.cache
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/robot-api.GeneratedMSBuildEditorConfig.editorconfig
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/robot-api.AssemblyInfoInputs.cache
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/robot-api.AssemblyInfo.cs
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/robot-api.csproj.CoreCompileInputs.cache
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/robot-api.MvcApplicationPartsAssemblyInfo.cs
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/robot-api.MvcApplicationPartsAssemblyInfo.cache
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/staticwebassets.build.json
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/staticwebassets.development.json
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/staticwebassets/msbuild.robot-api.Microsoft.AspNetCore.StaticWebAssets.props
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/staticwebassets/msbuild.build.robot-api.props
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.robot-api.props
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.robot-api.props
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/staticwebassets.pack.json
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/scopedcss/bundle/robot-api.styles.css
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/robot-api.csproj.CopyComplete
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/robot-api.dll
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/refint/robot-api.dll
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/robot-api.xml
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/robot-api.pdb
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/robot-api.genruntimeconfig.cache
+/home/sunera/Music/Chili mama/New/Commands/robot-api/obj/Debug/net8.0/ref/robot-api.dll
